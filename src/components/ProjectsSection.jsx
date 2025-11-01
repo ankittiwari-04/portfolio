@@ -3,6 +3,13 @@ import { FiExternalLink } from "react-icons/fi";
 
 const projects = [
   {
+    title: "solana-token-launchpad",
+    description:
+      "Launchpad platform for creating, deploying, and managing Solana-based tokens with ease. Built using JavaScript and Solana Web3 tools.",
+    tech: ["Solana", "JavaScript", "Blockchain", "Web3.js"],
+    link: "https://github.com/ankittiwari-04/solana-token-launchpad",
+  },
+  {
     title: "create-solana-token",
     description:
       "Solana blockchain project to create & deploy your own SPL token using Rust and Anchor.",
